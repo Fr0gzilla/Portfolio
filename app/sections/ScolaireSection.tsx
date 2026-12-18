@@ -63,7 +63,7 @@ export default function ScolaireSection() {
           <p className="text-[var(--text-muted)]">ESNA — Bruz</p>
 
           <p className="text-[var(--accent)] font-semibold mb-4">
-            2024 → 2026
+            2024 → 2027
           </p>
 
           <p className="text-[var(--text-secondary)] leading-relaxed">
